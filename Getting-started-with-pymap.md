@@ -6,10 +6,8 @@ The core of your pymap project is the central project file. It stores a mapping 
 
 `from pymap import project`
 
-2. Create a new project using this code:
+2. Create a new project and save it to your desired path, e.g. e.g. _/my/path/file.pmp_, using this code:
 
-`proj = project.Project()`
+`project.create_project('/my/path/file.pmp')
 
-3. Save the newly created project instance to any desired file, e.g. _/my/path/file.pmp_
-
-`proj.save_project('/my/path/file.pmp')`
+3. You should get confirmation that the project itself, a constants file, a configuration file and an overworld image association file have been created. You should find all those files where you specified the project to be.
